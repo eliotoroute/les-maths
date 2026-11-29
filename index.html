@@ -307,7 +307,7 @@ function render() {
     if (fin >= addDays(examDate(), -7)) { color = "var(--orange)"; }
     if (fin > addDays(examDate(), -2)) { color = "var(--red)"; }
     dateTxt = fin.toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long"});
-    daysTxt = days + (days > 1 ? " jours de révisions" : " jour de révision");
+    daysTxt = "Encore " + days + (days > 1 ? " jours !" : " jour !");
   }
   var root = document.documentElement;
   endColor = color; applyAccent();
